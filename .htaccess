@@ -1,0 +1,11 @@
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^database(/|$) - [F,L]
+    RewriteRule ^\. - [F,L]
+</IfModule>
+
+<FilesMatch "^(Dockerfile|render\.yaml|docker-entrypoint\.sh|gemini_config\.php|\.env|\.gitignore|\.dockerignore)$">
+    Require all denied
+</FilesMatch>

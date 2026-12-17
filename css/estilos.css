@@ -1,0 +1,1488 @@
+
+/* =================================
+   TLALLI VIVA - DISEÑO PRINCIPAL
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f8f5ed;
+    color: #333;
+}
+
+/* ENCABEZADO */
+
+.encabezado {
+    background-color: #263d2c;
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo h1 {
+    font-size: 30px;
+    letter-spacing: 4px;
+    color: #e8c77a;
+}
+
+.logo p {
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-top: 5px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #e8c77a;
+}
+
+.btn-login {
+    background-color: #c28b45;
+    padding: 11px 18px;
+    border-radius: 5px;
+}
+
+/* PORTADA */
+
+.portada {
+    min-height: 570px;
+    background:
+        linear-gradient(rgba(20, 35, 23, 0.65),
+        rgba(20, 35, 23, 0.65)),
+        url("../imagenes/portada.jpg");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    color: white;
+}
+
+.portada-contenido {
+    max-width: 700px;
+}
+
+.portada-contenido span {
+    color: #e8c77a;
+    letter-spacing: 4px;
+    font-size: 14px;
+}
+
+.portada-contenido h2 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin: 25px 0;
+}
+
+.portada-contenido p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.boton {
+    display: inline-block;
+    background-color: #c28b45;
+    color: white;
+    padding: 15px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background-color: #a66d2e;
+}
+
+/* INTRODUCCIÓN */
+
+.introduccion {
+    padding: 85px 12%;
+    text-align: center;
+}
+
+.introduccion h2 {
+    color: #36563b;
+    font-size: 34px;
+    margin-bottom: 25px;
+}
+
+.introduccion p {
+    max-width: 850px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.9;
+    color: #555;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    background-color: #263d2c;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+/* ADAPTACIÓN A CELULARES */
+
+@media (max-width: 768px) {
+
+    .encabezado {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .portada {
+        min-height: 500px;
+        padding: 50px 7%;
+    }
+
+    .portada-contenido h2 {
+        font-size: 34px;
+    }
+
+    .portada-contenido p {
+        font-size: 16px;
+    }
+}
+
+/* =================================
+   SECCIÓN DE COMUNIDADES
+================================= */
+
+.seccion-comunidades {
+    padding: 70px 8%;
+    text-align: center;
+    min-height: 600px;
+}
+
+.seccion-comunidades h2 {
+    color: #36563b;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.descripcion-seccion {
+    color: #666;
+    font-size: 17px;
+    margin-bottom: 45px;
+    line-height: 1.7;
+}
+
+.contenedor-comunidades {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.tarjeta-comunidad {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.09);
+    text-align: left;
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-bottom: 4px solid #c28b45;
+}
+
+.tarjeta-comunidad:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.contenido-tarjeta {
+    padding: 27px;
+}
+
+.tarjeta-comunidad h3 {
+    color: #36563b;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.tarjeta-comunidad p {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.tarjeta-comunidad span {
+    color: #a66d2e;
+    font-size: 14px;
+}
+
+/* ADAPTACIÓN A CELULARES */
+
+@media (max-width: 900px) {
+    .contenedor-comunidades {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .contenedor-comunidades {
+        grid-template-columns: 1fr;
+    }
+
+    .seccion-comunidades h2 {
+        font-size: 28px;
+    }
+}
+
+/* =========================================
+   PANELES DE ADMINISTRACIÓN - TLALLI VIVA
+========================================= */
+
+.panel-layout {
+    display: flex;
+    min-height: 100vh;
+    background: #f8f5ed;
+}
+
+.panel-menu {
+    width: 260px;
+    flex-shrink: 0;
+    background: #263d2c;
+    color: white;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.panel-marca {
+    text-align: center;
+    padding-bottom: 30px;
+    border-bottom: 1px solid rgba(255,255,255,.18);
+}
+
+.panel-marca h2 {
+    color: #e8c77a;
+    letter-spacing: 3px;
+    font-size: 25px;
+}
+
+.panel-marca p {
+    font-size: 12px;
+    margin-top: 8px;
+    color: #e8e2d4;
+}
+
+.panel-menu h3 {
+    margin: 30px 10px 15px;
+    color: #e8c77a;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.panel-menu a {
+    display: block;
+    padding: 13px 15px;
+    margin: 5px 0;
+    color: #f8f5ed;
+    text-decoration: none;
+    border-radius: 7px;
+    transition: .3s;
+    font-size: 14px;
+}
+
+.panel-menu a:hover {
+    background: #3b5941;
+    color: #e8c77a;
+}
+
+.panel-menu .cerrar-panel {
+    margin-top: auto;
+    background: #a6533c;
+    text-align: center;
+}
+
+.panel-menu .cerrar-panel:hover {
+    background: #873e2c;
+    color: white;
+}
+
+.panel-contenido {
+    flex: 1;
+    min-width: 0;
+    padding: 40px;
+}
+
+.panel-superior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.panel-superior h1 {
+    color: #263d2c;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.panel-superior p {
+    color: #777;
+    font-size: 15px;
+}
+
+.panel-etiqueta {
+    background: #e8dfca;
+    color: #76532f;
+    padding: 10px 17px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.panel-bienvenida {
+    background: linear-gradient(120deg, #36563b, #263d2c);
+    color: white;
+    padding: 30px;
+    border-radius: 14px;
+    margin-bottom: 30px;
+    box-shadow: 0 6px 18px rgba(0,0,0,.08);
+}
+
+.panel-bienvenida h2 {
+    color: #e8c77a;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.panel-bienvenida p {
+    line-height: 1.7;
+    color: #f3eee3;
+}
+
+.panel-titulo-seccion {
+    color: #36563b;
+    font-size: 21px;
+    margin: 30px 0 18px;
+}
+
+.panel-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.panel-tarjeta {
+    display: block;
+    background: white;
+    padding: 27px;
+    border-radius: 12px;
+    text-decoration: none;
+    border: 1px solid #eee8dc;
+    border-bottom: 4px solid #c28b45;
+    box-shadow: 0 5px 16px rgba(0,0,0,.06);
+    transition: .3s;
+}
+
+.panel-tarjeta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 22px rgba(0,0,0,.11);
+}
+
+.panel-icono {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.panel-tarjeta h3 {
+    color: #36563b;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.panel-tarjeta p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.panel-nota {
+    margin-top: 25px;
+    padding: 18px 20px;
+    background: #eee8d9;
+    border-left: 4px solid #c28b45;
+    border-radius: 7px;
+    color: #5e574a;
+    line-height: 1.6;
+}
+
+/* Tablas de administración */
+
+.tabla-contenedor {
+    width: 100%;
+    overflow-x: auto;
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(0,0,0,.06);
+}
+
+.tabla-panel {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+.tabla-panel th {
+    background: #263d2c;
+    color: white;
+    padding: 15px;
+    text-align: left;
+    font-size: 13px;
+}
+
+.tabla-panel td {
+    padding: 14px 15px;
+    border-bottom: 1px solid #eee9df;
+    color: #555;
+    font-size: 14px;
+}
+
+.tabla-panel tr:hover td {
+    background: #faf7f0;
+}
+
+.panel-estado {
+    display: inline-block;
+    padding: 6px 11px;
+    border-radius: 20px;
+    background: #e2efdf;
+    color: #36563b;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.panel-acciones a,
+.panel-acciones button {
+    border: none;
+    background: #c28b45;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.panel-regresar {
+    display: inline-block;
+    margin-top: 25px;
+    color: #36563b;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.panel-regresar:hover {
+    color: #a66d2e;
+}
+
+@media (max-width: 800px) {
+    .panel-layout {
+        flex-direction: column;
+    }
+
+    .panel-menu {
+        width: 100%;
+    }
+
+    .panel-menu .cerrar-panel {
+        margin-top: 15px;
+    }
+
+    .panel-contenido {
+        padding: 25px 18px;
+    }
+
+    .panel-tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    .panel-superior h1 {
+        font-size: 25px;
+    }
+}
+
+/* =========================================
+   DISEÑO DE TABLAS ADMINISTRATIVAS
+========================================= */
+
+.pagina-admin-tabla {
+    background: #f8f5ed;
+    min-height: 100vh;
+}
+
+.pagina-admin-tabla .contenido-admin {
+    width: 94%;
+    max-width: 1450px;
+    margin: 45px auto;
+}
+
+.pagina-admin-tabla .encabezado-admin {
+    background: linear-gradient(120deg, #263d2c, #36563b);
+    color: white;
+    padding: 32px 38px;
+    border-radius: 14px;
+    margin-bottom: 28px;
+    box-shadow: 0 6px 18px rgba(0,0,0,.08);
+}
+
+.pagina-admin-tabla .encabezado-admin h1 {
+    color: #e8c77a;
+    font-size: 29px;
+    margin-bottom: 10px;
+}
+
+.pagina-admin-tabla .encabezado-admin p {
+    color: #f3eee3;
+    font-size: 15px;
+}
+
+.pagina-admin-tabla .tarjeta-tabla {
+    background: white;
+    padding: 22px;
+    border-radius: 13px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.06);
+    overflow-x: auto;
+}
+
+.pagina-admin-tabla table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+    background: white;
+}
+
+.pagina-admin-tabla table th {
+    background: #263d2c;
+    color: white;
+    padding: 16px 14px;
+    text-align: left;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.pagina-admin-tabla table th:first-child {
+    border-radius: 7px 0 0 0;
+}
+
+.pagina-admin-tabla table th:last-child {
+    border-radius: 0 7px 0 0;
+}
+
+.pagina-admin-tabla table td {
+    padding: 15px 14px;
+    border-bottom: 1px solid #eee9df;
+    color: #555;
+    font-size: 14px;
+    line-height: 1.5;
+    vertical-align: middle;
+}
+
+.pagina-admin-tabla table tr:nth-child(even) td {
+    background: #faf8f3;
+}
+
+.pagina-admin-tabla table tr:hover td {
+    background: #f1eddf;
+}
+
+.pagina-admin-tabla table button {
+    background: #c28b45;
+    color: white;
+    border: none;
+    padding: 9px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.pagina-admin-tabla table button:hover {
+    background: #a66d2e;
+}
+
+.pagina-admin-tabla .regresar-admin {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 20px;
+    background: #36563b;
+    color: white;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.pagina-admin-tabla .regresar-admin:hover {
+    background: #263d2c;
+}
+
+.pagina-admin-tabla .mensaje-vacio {
+    text-align: center;
+    padding: 30px;
+    color: #777;
+}
+
+@media (max-width: 768px) {
+    .pagina-admin-tabla .contenido-admin {
+        width: 96%;
+        margin: 25px auto;
+    }
+
+    .pagina-admin-tabla .encabezado-admin {
+        padding: 24px;
+    }
+
+    .pagina-admin-tabla .encabezado-admin h1 {
+        font-size: 23px;
+    }
+
+    .pagina-admin-tabla .tarjeta-tabla {
+        padding: 12px;
+    }
+}
+
+/* =====================================
+   COMUNIDADES - TLALLI VIVA
+===================================== */
+
+.introduccion-comunidades {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 45px;
+}
+
+.etiqueta-comunidades {
+    display: inline-block;
+    color: #a66d2e;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.introduccion-comunidades h2 {
+    color: #263d2c;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.introduccion-comunidades .descripcion-seccion {
+    color: #666;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.contenedor-comunidades {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.tarjeta-comunidad {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid #eee8dc;
+    box-shadow: 0 5px 18px rgba(0,0,0,.07);
+    transition: .3s;
+}
+
+.tarjeta-comunidad:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,.12);
+}
+
+.imagen-comunidad {
+    width: 100%;
+    height: 210px;
+    overflow: hidden;
+}
+
+.imagen-comunidad img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .4s;
+}
+
+.tarjeta-comunidad:hover .imagen-comunidad img {
+    transform: scale(1.05);
+}
+
+.imagen-pendiente {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #e9eddf;
+    color: #36563b;
+}
+
+.imagen-pendiente span {
+    font-size: 45px;
+}
+
+.imagen-pendiente p {
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.contenido-tarjeta {
+    padding: 23px;
+}
+
+.contenido-tarjeta h3 {
+    color: #36563b;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.contenido-tarjeta p {
+    color: #666;
+    line-height: 1.7;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.ubicacion-comunidad {
+    display: block;
+    color: #8a704b;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.boton-conocer {
+    display: inline-block;
+    background: #36563b;
+    color: white;
+    padding: 11px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.boton-conocer:hover {
+    background: #c28b45;
+    color: white;
+}
+
+@media (max-width: 900px) {
+    .contenedor-comunidades {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .contenedor-comunidades {
+        grid-template-columns: 1fr;
+    }
+
+    .introduccion-comunidades h2 {
+        font-size: 25px;
+    }
+}
+
+/* FAVORITOS Y RESEÑAS - DISEÑO PEQUEÑO */
+
+.interacciones-tlalli {
+    margin-top: 10px;
+    padding: 9px;
+    background: #faf8f3;
+    border: 1px solid #e9e1d5;
+    border-radius: 9px;
+    font-size: 12px;
+}
+
+.boton-favorito {
+    padding: 6px 11px;
+    background: #805044;
+    color: white;
+    border: none;
+    border-radius: 18px;
+    font-size: 11px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.boton-favorito:hover {
+    background: #60392f;
+}
+
+.interacciones-tlalli > p {
+    margin: 8px 0;
+    color: #625345;
+    font-size: 11px;
+}
+
+.formulario-resena {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 9px;
+}
+
+.formulario-resena label {
+    color: #625044;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.formulario-resena select,
+.formulario-resena textarea {
+    width: 100%;
+    padding: 7px;
+    border: 1px solid #e1d7c8;
+    border-radius: 7px;
+    background: white;
+    color: #554638;
+    font-family: inherit;
+    font-size: 11px;
+    box-sizing: border-box;
+}
+
+.formulario-resena textarea {
+    min-height: 48px;
+    resize: vertical;
+}
+
+.formulario-resena button {
+    align-self: flex-start;
+    padding: 7px 12px;
+    background: #71805a;
+    color: white;
+    border: none;
+    border-radius: 18px;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.formulario-resena button:hover {
+    background: #566541;
+}
+
+.lista-resenas {
+    margin-top: 11px;
+    padding-top: 8px;
+    border-top: 1px solid #e9e1d5;
+}
+
+.lista-resenas h4 {
+    margin: 0 0 8px;
+    color: #604a3b;
+    font-size: 12px;
+}
+
+.opinion-tlalli {
+    padding: 8px;
+    margin-bottom: 6px;
+    background: white;
+    border: 1px solid #eee7dd;
+    border-radius: 7px;
+    font-size: 11px;
+}
+
+.opinion-tlalli strong {
+    color: #805044;
+}
+
+.opinion-tlalli p {
+    margin: 5px 0;
+    color: #625345;
+}
+
+.opinion-tlalli p:first-of-type {
+    color: #c18b35;
+    letter-spacing: 1px;
+}
+
+.opinion-tlalli small {
+    color: #999083;
+    font-size: 10px;
+}
+
+@media (max-width: 600px) {
+    .interacciones-tlalli {
+        padding: 8px;
+    }
+}
+
+.rejilla-cultural {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    align-items: stretch;
+}
+
+.tarjeta-cultural {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid #e8dfd5;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.07);
+}
+
+.tarjeta-cultural > img {
+    display: block;
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.contenido-cultural-tarjeta {
+    padding: 12px;
+}
+
+.contenido-cultural-tarjeta h3 {
+    margin-top: 0;
+    font-size: 16px;
+}
+
+.interacciones-tlalli {
+    margin-top: 10px;
+    padding: 8px;
+    border-radius: 9px;
+    background: #faf8f3;
+    border: 1px solid #e9e1d5;
+}
+
+@media (max-width: 850px) {
+    .rejilla-cultural {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    .rejilla-cultural {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* IMAGEN DE PORTADA DE LA COMUNIDAD */
+.presentacion-comunidad img {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    height: 280px;
+    object-fit: cover;
+    margin: 20px auto;
+    border-radius: 14px;
+}
+
+/* PRESENTACIÓN PRINCIPAL DE LA COMUNIDAD */
+.presentacion-comunidad {
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 25px;
+    text-align: center;
+}
+
+.presentacion-comunidad h1 {
+    text-align: center;
+    font-size: 30px;
+    margin: 12px 0;
+}
+
+.presentacion-comunidad h2,
+.presentacion-comunidad p {
+    text-align: center;
+    margin: 10px auto;
+}
+
+.presentacion-comunidad img {
+    display: block;
+    width: 100%;
+    max-width: 550px;
+    height: 260px;
+    object-fit: cover;
+    margin: 22px auto;
+    border-radius: 14px;
+}
+
+/* TARJETA DE FAVORITOS DE LA PORTADA */
+.presentacion-comunidad .interacciones-tlalli {
+    max-width: 550px;
+    margin: 15px auto;
+    padding: 12px;
+    text-align: center;
+    background: #faf8f3;
+    border: 1px solid #e8dfd5;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+@media (max-width: 600px) {
+    .presentacion-comunidad {
+        padding: 15px;
+    }
+
+    .presentacion-comunidad h1 {
+        font-size: 24px;
+    }
+
+    .presentacion-comunidad img {
+        height: 200px;
+    }
+}
+/* BOTÓN VOLVER AL INICIO */
+.boton-regresar {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin: 18px 0 10px 25px;
+    padding: 9px 18px;
+    background: #f4eee2;
+    color: #66513b;
+    border: 1px solid #d8c8ad;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.boton-regresar:hover {
+    background: #6b7d4a;
+    color: white;
+    border-color: #6b7d4a;
+    transform: translateX(-3px);
+}
+/* DISEÑO DEL INICIO DE SESIÓN */
+
+.campo-login {
+    margin-bottom: 22px;
+}
+
+.campo-login label {
+    display: block;
+    margin-bottom: 8px;
+    color: #3d4938;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.campo-login input {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #d5d8cc;
+    border-radius: 10px;
+    background: #fafaf6;
+    font-size: 15px;
+    box-sizing: border-box;
+    outline: none;
+    transition: 0.3s;
+}
+
+.campo-login input:focus {
+    border-color: #71865c;
+    box-shadow: 0 0 0 3px rgba(113, 134, 92, 0.15);
+    background: #ffffff;
+}
+
+.boton-login {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: #526b46;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton-login:hover {
+    background: #394d32;
+}
+.enlace-registro {
+    color: #526b46;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.enlace-registro:hover {
+    color: #394d32;
+    text-decoration: underline;
+}
+/* TARJETAS DE INICIO DE SESIÓN Y REGISTRO */
+
+.tarjeta-autenticacion {
+    max-width: 480px;
+    width: 90%;
+    margin: 45px auto;
+    padding: 35px;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.12);
+    border: 1px solid #e5e5d9;
+    box-sizing: border-box;
+}
+
+.tarjeta-autenticacion .contenido-tarjeta {
+    width: 100%;
+}
+
+@media (max-width: 600px) {
+    .tarjeta-autenticacion {
+        padding: 24px;
+        margin: 25px auto;
+    }
+}
+/* CUADRO DE MENSAJE DE CONTACTO */
+
+.campo-login textarea {
+    width: 100%;
+    min-height: 150px;
+    padding: 13px 15px;
+    border: 1px solid #d5d8cc;
+    border-radius: 10px;
+    background: #fafaf6;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    box-sizing: border-box;
+    outline: none;
+    resize: vertical;
+    transition: 0.3s;
+}
+
+.campo-login textarea:focus {
+    border-color: #71865c;
+    box-shadow: 0 0 0 3px rgba(113, 134, 92, 0.15);
+    background: #ffffff;
+}
+/* TARJETAS DE VOCES DE NUESTRAS COMUNIDADES */
+
+.tarjeta-voz {
+    background: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid #e5e5d9;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tarjeta-voz:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.13);
+}
+
+.tarjeta-voz img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.tarjeta-voz .contenido-tarjeta {
+    padding: 22px;
+}
+
+.tarjeta-voz h3 {
+    color: #394d32;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.tarjeta-voz p {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.tarjeta-voz audio {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.tarjeta-voz strong {
+    color: #526b46;
+}
+
+/* ADMINISTRACION DE VOCES */
+
+.voces-admin-formulario {
+    background: #ffffff;
+    padding: 30px;
+    margin: 25px 0 40px;
+    border-radius: 16px;
+    border: 1px solid #e5e5d9;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+    max-width: 850px;
+}
+
+.voces-admin-formulario h2 {
+    color: #394d32;
+    margin-bottom: 12px;
+}
+
+.voces-admin-formulario > p {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.voces-admin-formulario select,
+.voces-admin-formulario input[type="file"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d5d8cc;
+    border-radius: 10px;
+    background: #fafaf6;
+    box-sizing: border-box;
+}
+
+.voces-admin-formulario small {
+    display: block;
+    color: #777;
+    margin-top: 7px;
+}
+
+.voces-admin-formulario .boton-login {
+    max-width: 260px;
+}
+
+.voces-admin-lista {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 22px;
+    margin-top: 22px;
+}
+
+.voz-admin-item {
+    background: #ffffff;
+    border: 1px solid #e5e5d9;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.voz-admin-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 9px 23px rgba(0, 0, 0, 0.12);
+}
+
+.voz-admin-item > img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+.voz-admin-contenido {
+    padding: 22px;
+}
+
+.voz-admin-contenido h3 {
+    color: #394d32;
+    font-size: 20px;
+    margin: 0 0 15px;
+}
+
+.voz-admin-contenido p {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 10px;
+    overflow-wrap: anywhere;
+}
+
+.voz-admin-contenido strong {
+    color: #526b46;
+}
+
+.voz-admin-contenido audio {
+    width: 100%;
+    margin: 12px 0 18px;
+}
+
+.boton-eliminar-voz {
+    width: 100%;
+    padding: 12px;
+    background: #a94442;
+    color: #ffffff;
+    border: none;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.boton-eliminar-voz:hover {
+    background: #843431;
+}
+
+@media (max-width: 600px) {
+    .voces-admin-formulario {
+        padding: 20px;
+    }
+
+    .voces-admin-lista {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Diseño de testimonios con transcripción */
+.contenedor-voces {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: 100%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.tarjeta-voz-doble {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 30px;
+    width: 100%;
+    padding: 25px;
+    margin: 0 auto 30px;
+    box-sizing: border-box;
+    align-items: start;
+}
+
+.voz-columna,
+.transcripcion-voz {
+    min-width: 0;
+}
+
+.voz-columna img {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.transcripcion-voz {
+    background: #f5f1e8;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: left;
+    line-height: 1.8;
+    min-height: 250px;
+}
+
+.transcripcion-voz h3 {
+    color: #405b3c;
+    margin-top: 0;
+    text-align: center;
+}
+
+.transcripcion-voz p {
+    color: #444;
+}
+
+@media (max-width: 700px) {
+    .tarjeta-voz-doble {
+        grid-template-columns: 1fr;
+    }
+}
+/* BIENVENIDA: ¿QUÉ TRADICIÓN ERES? */
+
+body.pagina-bienvenida-tradicion {
+    margin: 0;
+    min-height: 100vh;
+    background-image: url("../imagenes/fondo_bienvenida_tradicion.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pagina-bienvenida-tradicion .contenedor-tradicion {
+    width: 90%;
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 45px 30px;
+    text-align: center;
+    background: rgba(255, 248, 225, 0.78);
+    border: 3px solid #b58a32;
+    border-radius: 25px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+}
+
+.pagina-bienvenida-tradicion .contenedor-tradicion h1 {
+    color: #17472d;
+    font-size: 42px;
+    margin-bottom: 25px;
+}
+
+.pagina-bienvenida-tradicion .contenedor-tradicion p {
+    color: #49351e;
+    font-size: 21px;
+    margin: 18px 0;
+}
+
+.pagina-bienvenida-tradicion .contenedor-tradicion a {
+    display: inline-block;
+    margin: 15px 8px 0;
+    padding: 15px 30px;
+    border-radius: 35px;
+    background: #176333;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+.pagina-bienvenida-tradicion .contenedor-tradicion a:hover {
+    background: #b88624;
+    transform: translateY(-3px);
+}

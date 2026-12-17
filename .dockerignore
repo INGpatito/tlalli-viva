@@ -1,0 +1,7 @@
+.DS_Store
+.env
+.env.*
+gemini_config.php
+.git/
+*.pem
+*.log
